@@ -12,7 +12,7 @@
 ## What is this?
 Look, most mini project management systems built for assignments are incredibly basic, full of boilerplate UI, and fall apart when tested. This one doesn't. 
 
-TaskFlow is a fully functional, full-stack application. The goal was to build a relentless, stable CRUD system backed by **SQLite** and **Node.js/Express**, whilst wrapping it in a violently minimalistic, minimalistic frontend.
+TaskFlow is a fully functional, full-stack application. The goal was to build a relentless, stable CRUD system backed by **SQLite** and **Node.js/Express**, whilst wrapping it in a minimalistic frontend.
 
 ## The Tech Stack
 
