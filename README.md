@@ -14,14 +14,11 @@ Look, most mini project management systems built for assignments are incredibly 
 
 TaskFlow is a fully functional, full-stack application. The goal was to build a relentless, stable CRUD system backed by **SQLite** and **Node.js/Express**, whilst wrapping it in a violently minimalistic, ultra-premium frontend.
 
-We didn't just meet the assignment criteria; we built an architecture tailored heavily around performance, input-validation, and an aesthetic mirroring [Google Antigravity](https://antigravity.google/).
-
 <div align="center">
   <img src="assets/demo_dashboard.png" alt="TaskFlow Dashboard View" width="100%" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); margin-top: 20px;" />
 </div>
 
 ## The Tech Stack
-*No sugarcoating here. Below is exactly what makes this system tick, strictly utilizing raw SQL queries—avoiding heavy ORMs to prioritize speed and raw capability.*
 
 ### ⚡ Frontend
 - **React + Vite:** Instant hot-reloading and lightning-fast builds.
@@ -43,7 +40,7 @@ We didn't just meet the assignment criteria; we built an architecture tailored h
 
 ## 🚀 How to actually run this locally
 
-You need two active terminal windows to handle both server endpoints simultaneously. The application uses port **5173** for the frontend, and port **5001** for the backend to prevent the notorious `macOS AirPlay port 5000` conflict.
+You need two active terminal windows to handle both server endpoints simultaneously. The application uses port **5173** for the frontend, and port **5001** for the backend.
 
 ### 1. Boot up the backend API
 Open your terminal, traverse into the backend directory, and start the local Node instance:
