@@ -4,7 +4,7 @@
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/SQLite.svg" width="60" alt="SQLite" />
 
   <h1>TaskFlow: Mini Project Management System</h1>
-  <p><em>Built with Node.js, Express, React, and a Google Antigravity aesthetic.</em></p>
+  <p><em>Built with Node.js, Express & React.</em></p>
 </div>
 
 ---
