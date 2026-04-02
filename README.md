@@ -14,10 +14,6 @@ Look, most mini project management systems built for assignments are incredibly 
 
 TaskFlow is a fully functional, full-stack application. The goal was to build a relentless, stable CRUD system backed by **SQLite** and **Node.js/Express**, whilst wrapping it in a violently minimalistic, ultra-premium frontend.
 
-<div align="center">
-  <img src="assets/demo_dashboard.png" alt="TaskFlow Dashboard View" width="100%" style="border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); margin-top: 20px;" />
-</div>
-
 ## The Tech Stack
 
 ### ⚡ Frontend
@@ -77,3 +73,13 @@ If you want to bypass the frontend and interface natively with `curl` or Postman
 - `DELETE /api/tasks/:id`
 
 </details>
+
+---
+
+## 📸 Application Gallery
+
+*Scroll horizontally horizontally to view all screenshots.*
+
+| Dashboard View | Project Listings | Project Details | Filtering Interface | Task Creation |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="assets/1.png" width="600" /> | <img src="assets/2.png" width="600" /> | <img src="assets/3.png" width="600" /> | <img src="assets/4.png" width="600" /> | <img src="assets/5.png" width="600" /> |
